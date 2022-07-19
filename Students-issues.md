@@ -4,7 +4,7 @@
 
 Example of when it might happen:
 
-1. *We're in `p1` branch and it has 2 uncommitted changes*
+1. *We're in `p1` branch, and it has 2 uncommitted changes*
 
 2. *We then create a new branch with `git checkout p2` or `git switch -c p2`*
 
@@ -22,7 +22,7 @@ Example of when it might happen:
 - Run `git stash pop` to restore your changes
 
 **What should I do so it won't happen again?**
-- You'll have to checkout from master
+- You'll have to checkout from master whenever you try to solve a new challenge
   - Run `git branch` and make sure the star is next to `master`
     - If it's not, run `git switch master` to switch to `master`
   - Run `git switch -c <BRANCH_NAME>`
