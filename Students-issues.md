@@ -4,9 +4,9 @@
 
 Example of when it might happen:
 
-- *We're in `p1` branch and it has 2 uncommitted changes*
+1. *We're in `p1` branch and it has 2 uncommitted changes*
 
-- `git checkout p2` or `git switch -c p2`
+2. *We then create a new branch with `git checkout p2` or `git switch -c p2`*
 
 
 **Why is it an issue?** 
